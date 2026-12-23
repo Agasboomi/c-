@@ -648,3 +648,31 @@ int main() {
     delete userATM;
     return 0;
 }
+
+Arrange in accesding order
+#include <iostream>
+#include <vector>
+#include <utility> // Required for std::swap (or included via <iostream>)
+using namespace std;
+
+int main() {
+    vector<int> v = {2, 6, 3, 9, 4};
+    int n = v.size();
+
+    // Compare adjacent elements and swap if they are in the wrong order
+    for (int i = 0; i < n - 1; i++) {
+        for (int j = 0; j < n - i - 1; j++) {
+            if (v[j] > v[j + 1]) {
+                swap(v[j], v[j + 1]);
+            }
+        }
+    }
+
+    // Print the sorted vector
+    for (int x : v) {
+        cout << x << " ";
+    }
+
+    return 0;
+}
+
