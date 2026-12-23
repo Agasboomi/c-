@@ -1,0 +1,650 @@
+
+
+// // #include <iostream>
+// // // using namespace std;
+// // int factorial(int n){
+// //     if(n<=1){
+// //         return 1;
+// //     }
+// //     return n*factorial(n-1);
+// // }
+
+// // int main()
+// // {
+// //  int n = 5;
+// //  std::cout<< factorial(n);
+// //  return 0;
+// // }
+
+// // #include<iostream>
+// // #include<algorithm>
+// // using namespace std;
+// // int main() {
+// //     string w = "mam";
+// //     string rev = w;
+// //     reverse(rev.begin(),rev.end());
+// //     if(w == rev){
+// //         cout<<w<<"pal";
+// //     }else{
+// //         cout<<w<<"not";
+// //     }
+// //     return 0;
+// // }
+
+// // #include<iostream>
+// // using namespace std;
+
+// // int main(){
+// //     int a = 5;
+// //     int b = 10;
+    
+// //     a = a+b; //15
+// //     b = a-b; //5
+// //     a = a-b; //10
+    
+// //     cout<<a<<b;
+// //     return 0;
+// // }
+
+// // #include<iostream>
+// // using namespace std;
+
+// // int main(){
+// //     for(int i=1;i<=5;i++){
+// //         cout<<i<<endl;
+// //     }
+// //     return 0;
+// // }
+
+
+// // #include <iostream>
+// // #include <thread>
+// // using namespace std;
+
+// // void printMessage() {
+// //     cout << "Running inside a separate thread!\n";
+// // }
+
+// // int main() {
+// //     thread t1(printMessage); // Starts a new thread
+// //     t1.join();               // Waits for the thread to finish
+// //     return 0;
+// // }
+
+
+// // Find sec largest number
+// // #include <iostream>
+// // #include <climits>
+// // int main()
+// // {
+// //     int nums[] = {10,3,5,66,55};
+// //     int lar = INT_MIN;
+// //     int sec = INT_MIN;
+// //     for (int num:nums){
+// //         if(num > lar){
+// //             sec = lar;
+// //             lar = num;
+// //         }else if(num>sec && num != lar){
+// //             sec = num;
+// //         }
+        
+// //     }
+// //     std::cout<<sec;
+
+// //     return 0;
+// // }
+
+// // adding two number
+// // #include <iostream>
+// // using namespace std;
+
+// // int main()
+// // {
+// //     int a,b,res;
+// //     cin>>a;
+// //     cin>>b;
+// //     res = a+b;
+    
+// //     cout<<res;
+
+// //     return 0;
+// // }
+
+// // odd or even
+// // #include <iostream>
+// // using namespace std;
+
+// // int main(){
+// //     int a = 5;
+// //     if(a%2 == 0){
+// //         cout<<"even";
+// //     }else{
+// //         cout<<"odd";
+// //     }
+// // }
+
+// // max number in array
+// // #include <iostream>
+// // using namespace std;
+
+// // int main(){
+// //     int a[]={1,4,5,3,8};
+// //     int n = sizeof(a)/sizeof(a[0]); //where a standard int takes 4 bytes of memory
+// //     int max =a[0];
+// //     for(int i=0;i<n;i++){
+// //         if(a[i]>max){
+// //             max= a[i];
+// //         }
+// //     }
+// //     cout<<max;
+// // }
+
+// // 2 tables
+// // #include <iostream>
+// // using namespace std;
+
+// // int main(){
+// //     int a = 10,mu;
+// //     for(int i=1;i<=10;i++){
+// //         mu = a*i;
+// //         cout<<a<<"x"<<i<<"="<<mu<<"\n";
+// //     }
+    
+// // }
+
+// //factorial 
+// // #include <iostream>
+// // using namespace std;
+
+// // int main(){
+// //     long long fact = 1; // long long( 4+4 = 8 bytes) vaild only 20 after shows error. 
+// //     for(int i=1;i<=13;i++){
+// //         fact = fact*i;
+// //     }
+// //     cout<<fact;
+// // }
+
+// // Recurssion it will perform like stack 
+// #include <iostream>
+// using namespace std;
+
+// int fact(int n){  
+//     if(n==0)     //base
+//         return 1;
+//     return n*fact(n-1); //function calling 
+// }
+
+// int main(){
+//     cout<<fact(5);
+//     return 0;
+    
+// }
+
+// #include <iostream>
+// using namespace std;
+// int main()
+// {
+    
+//     int a = 0, b=1,c,n=5;
+//     for(int i =0; i<=n;i++){
+//         cout<<a;
+//         c = a+b;
+//         b = a;
+//         a = c;
+        
+//     }
+
+//     return 0;
+// }
+
+
+// //Simple way 
+// // #include <iostream>
+// // #include <algorithm>
+// // using namespace std;
+// // int main(){
+// //     string str = "agas";
+    
+// //     reverse(str.begin(),str.end());
+// //     cout<<str;
+// //     return 0;
+// // }
+1
+// //hard
+// #include <iostream>
+// using namespace std;
+// void reverseStr(string &str){
+//     int n = str.length();
+//     for(int i =0;i<n/2;i++)
+//     swap(str[i],str[n-i-1]);
+    
+// }
+// int main(){
+//     string str ="shri";
+//     reverseStr(str);
+//     cout <<str;
+//     return 0;
+// }
+
+
+// //reverse a number
+// #include <iostream>
+
+// using namespace std;
+
+// int reverseNum(int num) {
+//     int reversed = 0;
+//     while (num != 0) {
+//         int lastDigit = num % 10;              // Extract the last digit
+//         reversed = reversed * 10 + lastDigit;  // Append it to the reversed number
+//         num = num / 10;                        // Remove the last digit from num
+//     }
+//     return reversed;
+// }
+
+// int main() {
+//     int num = 1234;
+//     cout << reverseNum(num);
+//     return 0;
+// }
+
+#include <iostream>
+using namespace std;
+
+// Base class (Encapsulation & Abstraction)
+class Animal {
+protected:
+    string name;
+public:
+    Animal(string n) : name(n) {} // Constructor
+    virtual void speak() {        // Virtual function for Polymorphism
+        cout << name << " makes a sound." << endl;
+    }
+};
+
+// Derived class (Inheritance)
+class Dog : public Animal {
+public:
+    Dog(string n) : Animal(n) {}
+    void speak() override {       // Method Overriding
+        cout << name << " barks!" << endl;
+    }
+};
+
+int main() {
+    Animal* pet = new Dog("Buddy");
+    pet->speak(); // Outputs: Buddy barks!
+    delete pet;
+    return 0;
+}
+
+
+#include <iostream>
+#include <string>
+using namespace std;
+
+// 1. Defining the Class (Blueprint)
+class Student {
+public:
+    // Data members (Attributes)
+    string name;
+    int rollNumber;
+    float marks;
+
+    // Member function (Behavior)
+    void displayDetails() {
+        cout << "Name: " << name << endl;
+        cout << "Roll Number: " << rollNumber << endl;
+        cout << "Marks: " << marks << "%" << endl;
+        cout << "------------------------" << endl;
+    }
+};
+
+int main() {
+    // 2. Creating Objects (Instances of the class)
+    Student student1;
+    Student student2;
+
+    // Assigning values to student1
+    student1.name = "Aarav";
+    student1.rollNumber = 101;
+    student1.marks = 88.5;
+
+    // Assigning values to student2
+    student2.name = "Priya";
+    student2.rollNumber = 102;
+    student2.marks = 94.0;
+
+    // Calling member functions using objects
+    student1.displayDetails();
+    student2.displayDetails();
+
+    return 0;
+}
+
+
+#include <iostream>
+using namespace std;
+
+class BankAccount {
+private:
+    // Hidden data: cannot be accessed directly outside this class
+    double balance = 0.0;
+
+public:
+    // Setter function to safely add money
+    void deposit(double amount) {
+        if (amount > 0) {
+            balance += amount;
+            cout << "Deposited: " << amount << endl;
+        } else {
+            cout << "Invalid deposit amount!" << endl;
+        }
+    }
+
+    // Setter function to safely withdraw money
+    void withdraw(double amount) {
+        if (amount > 0 && amount <= balance) {
+            balance -= amount;
+            cout << "Withdrawn: " << amount << endl;
+        } else {
+            cout << "Insufficient funds or invalid amount!" << endl;
+        }
+    }
+
+    // Getter function to read the balance safely
+    double getBalance() {
+        return balance;
+    }
+};
+
+int main() {
+    BankAccount account;
+
+    // account.balance = 5000; // ERROR: 'balance' is private!
+
+    account.deposit(1000);      // Valid
+    account.withdraw(300);      // Valid
+    account.withdraw(2000);     // Blocked by validation
+
+    cout << "Current Balance: " << account.getBalance() << endl;
+
+    return 0;
+}
+
+
+#include <iostream>
+#include <string>
+using namespace std;
+
+// Base Class (Parent)
+class Vehicle {
+public:
+    string brand = "Toyota";
+
+    void honk() {
+        cout << "Beep! Beep!" << endl;
+    }
+};
+
+// Derived Class (Child)
+class Car : public Vehicle {
+public:
+    string model = "Corolla";
+};
+
+int main() {
+    Car myCar;
+
+    // Accessing inherited function and variable from Vehicle
+    myCar.honk();
+    cout << myCar.brand << " " << myCar.model << endl;
+
+    return 0;
+}
+
+#include <iostream>
+using namespace std;
+
+// Abstract Base Class (Defines the interface)
+class Payment {
+public:
+    // Pure virtual function (= 0 forces child classes to implement it)
+    virtual void pay(double amount) = 0; 
+};
+
+// Concrete Class 1 (Hides credit card processing details)
+class CreditCard : public Payment {
+public:
+    void pay(double amount) override {
+        cout << "Validating card and charging Rs. " << amount << " via Credit Card." << endl;
+    }
+};
+
+// Concrete Class 2 (Hides UPI processing details)
+class UPI : public Payment {
+public:
+    void pay(double amount) override {
+        cout << "Verifying PIN and transferring Rs. " << amount << " via UPI." << endl;
+    }
+};
+
+int main() {
+    // Payment p; // ERROR: Cannot create an object of an abstract class
+
+    Payment* method1 = new CreditCard();
+    Payment* method2 = new UPI();
+
+    // User interacts only with the simple pay() interface
+    method1->pay(500.0);
+    method2->pay(250.0);
+
+    delete method1;
+    delete method2;
+    return 0;
+}
+
+#include <iostream>
+using namespace std;
+
+class Calculator {
+public:
+    // Adds two integers
+    int add(int a, int b) {
+        return a + b;
+    }
+
+    // Adds three integers (same name, different parameter count)
+    int add(int a, int b, int c) {
+        return a + b + c;
+    }
+
+    // Adds two doubles (same name, different parameter types)
+    double add(double a, double b) {
+        return a + b;
+    }
+};
+
+int main() {
+    Calculator calc;
+    cout << calc.add(5, 10) << endl;       // Outputs: 15
+    cout << calc.add(5, 10, 15) << endl;   // Outputs: 30
+    cout << calc.add(2.5, 3.5) << endl;    // Outputs: 6
+    return 0;
+}
+
+#include <iostream>
+using namespace std;
+
+class Shape {
+public:
+    // 'virtual' tells C++ to look for overridden versions in child classes at runtime
+    virtual void draw() {
+        cout << "Drawing a generic shape" << endl;
+    }
+};
+
+class Circle : public Shape {
+public:
+    void draw() override {
+        cout << "Drawing a Circle" << endl;
+    }
+};
+
+class Square : public Shape {
+public:
+    void draw() override {
+        cout << "Drawing a Square" << endl;
+    }
+};
+
+int main() {
+    Shape* s1 = new Circle();
+    Shape* s2 = new Square();
+
+    s1->draw(); // Outputs: Drawing a Circle
+    s2->draw(); // Outputs: Drawing a Square
+
+    delete s1;
+    delete s2;
+    return 0;
+}
+
+
+// class & object
+// #include <iostream>
+// #include<string>
+// using namespace std;
+
+// class student{
+//     public:
+    
+//     string Name;
+//     void display(){
+//         cout<<"Name :"<<Name;
+//     }
+    
+// };
+
+// int main(){
+//     student st;
+//     st.Name = "Agasthee";
+    
+//     st.display();
+    
+//     return 0;
+// }
+
+// encapsulation
+// #include <iostream>
+// #include<string>
+// using namespace std;
+// class bank{
+// private:
+// double balance = 0.0;
+
+// public:
+// void deposit(double amount){
+//     if(amount>0){
+//         balance = amount+balance;
+//         cout<<amount;
+//     }else{
+//         cout<<"Invaild";
+//     }
+// }
+// double getbalance(){
+//     return balance;
+// }
+// };
+// int main(){
+//     bank account;
+    
+//     account.deposit(100);
+//     cout<<account.getbalance();
+
+//     return 0;
+// }
+
+
+// Inhertance
+// #include<iostream>
+// #include<string>
+// using namespace std;
+
+// class vehicle{
+//     public:
+    
+//     string brand = "BMW";
+    
+//     void hook(){
+//         cout<<"beep beep";
+//     }
+// };
+
+// class car : public vehicle{
+//     public:
+//     string model = "Agas";
+// };
+
+// int main(){
+//      car c1;
+     
+//      c1.hook();
+//      cout<<c1.brand<<" "<<c1.model;
+//      return 0;
+// }
+
+// polymophism
+// #include<iostream>
+// #include<string>
+// using namespace std;
+
+// class calc{
+//     public:
+    
+//     int add(int a , int b){
+//         return a+b;
+//     }
+//     int add(int a, int b, int c){
+//         return a+b+c;
+//     }
+// };
+
+// int main(){
+//     calc c;
+//     cout<<c.add(3,4)<<endl;
+//     cout<<c.add(3,5,6)<<endl;
+//     return 0;
+// }
+#include <iostream>
+using namespace std;
+
+// Abstract Class: Defines WHAT an ATM does, not HOW it does it
+class ATM {
+public:
+    // Pure virtual function (makes this class abstract)
+    virtual void withdrawMoney(double amount) = 0; 
+};
+
+// Derived Class: Handles the hidden internal complexity
+class BankATM : public ATM {
+public:
+    void withdrawMoney(double amount) override {
+        // Complex background steps hidden from the user
+        cout << "1. Connecting to bank server..." << endl;
+        cout << "2. Checking account balance..." << endl;
+        cout << "3. Dispensing cash: " << amount << endl;
+    }
+};
+
+int main() {
+    // ATM myATM; // ERROR! Cannot create an object of an abstract class
+
+    ATM* userATM = new BankATM(); 
+    
+    // The user only sees the simple action, not the internal steps
+    userATM->withdrawMoney(500); 
+
+    delete userATM;
+    return 0;
+}
